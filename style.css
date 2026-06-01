@@ -1,0 +1,231 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at center, #111 0%, #000 72%);
+  color: white;
+  font-family: Arial, sans-serif;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.screen {
+  display: none;
+  width: 100vw;
+  min-height: 100vh;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 22px;
+}
+
+.screen.active {
+  display: flex;
+}
+
+h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-size: 36px;
+  margin-bottom: 5px;
+}
+
+p {
+  font-size: 18px;
+  max-width: 560px;
+  opacity: 0.85;
+}
+
+.settings {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 28px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 15px;
+  opacity: 0.9;
+}
+
+select {
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: none;
+  font-size: 16px;
+}
+
+button {
+  margin-top: 22px;
+  padding: 14px 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  background: white;
+  color: black;
+}
+
+button:hover {
+  transform: scale(1.04);
+}
+
+#timer {
+  position: fixed;
+  top: 20px;
+  right: 25px;
+  font-size: 24px;
+  font-weight: bold;
+  opacity: 0.85;
+}
+
+#training-buttons {
+  position: fixed;
+  top: 12px;
+  left: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+#training-buttons button {
+  margin: 0;
+  padding: 10px 18px;
+  font-size: 15px;
+}
+
+#word-window {
+  width: 90vw;
+  height: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#word-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  transition: transform 0.04s linear;
+}
+
+#word {
+  font-size: 82px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+#translation {
+  font-size: 38px;
+  margin-top: 16px;
+  opacity: 0.9;
+  font-weight: 500;
+}
+
+#progress {
+  font-size: 16px;
+  opacity: 0.7;
+}
+
+#question {
+  font-size: 26px;
+  font-weight: bold;
+  opacity: 1;
+}
+
+#answers {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.answer-btn {
+  min-width: 280px;
+  max-width: 90vw;
+}
+
+#result {
+  margin-top: 20px;
+  font-size: 24px;
+  opacity: 1;
+}
+
+#mistakes {
+  margin-top: 12px;
+  max-width: 600px;
+  font-size: 15px;
+  opacity: 0.85;
+  line-height: 1.5;
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 34px;
+  }
+
+  h2 {
+    font-size: 30px;
+  }
+
+  p {
+    font-size: 16px;
+  }
+
+  .settings {
+    flex-direction: column;
+    width: 100%;
+    max-width: 320px;
+  }
+
+  select {
+    width: 100%;
+  }
+
+  #word {
+    font-size: 48px;
+  }
+
+  #translation {
+    font-size: 28px;
+  }
+
+  #timer {
+    font-size: 18px;
+    top: 16px;
+    right: 16px;
+  }
+
+  #training-buttons {
+    top: 12px;
+    left: 12px;
+    gap: 6px;
+  }
+
+  #training-buttons button {
+    font-size: 12px;
+    padding: 8px 10px;
+  }
+
+  #question {
+    font-size: 21px;
+  }
+
+  button {
+    font-size: 16px;
+    padding: 12px 24px;
+  }
+}

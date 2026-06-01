@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fast SAT Words</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div id="app">
+
+    <div id="start-screen" class="screen active">
+      <h1>Fast SAT Words</h1>
+      <p>Train vocabulary with fast tilted word flashes, then test yourself.</p>
+
+      <div class="settings">
+        <label>
+          Number of words
+          <select id="word-count">
+            <option value="20">20 words</option>
+            <option value="50">50 words</option>
+            <option value="100">100 words</option>
+          </select>
+        </label>
+
+        <label>
+          Speed
+          <select id="speed">
+            <option value="300">Slow</option>
+            <option value="200" selected>Medium</option>
+            <option value="120">Fast</option>
+          </select>
+        </label>
+
+        <label>
+          Study time
+          <select id="study-time">
+            <option value="300">5 minutes</option>
+            <option value="600">10 minutes</option>
+            <option value="900" selected>15 minutes</option>
+          </select>
+        </label>
+      </div>
+
+      <button id="start-btn">Start</button>
+    </div>
+
+    <div id="training-screen" class="screen">
+      <div id="timer">15:00</div>
+
+      <div id="training-buttons">
+        <button id="pause-btn">Pause</button>
+        <button id="finish-btn">Go to Quiz</button>
+      </div>
+
+      <div id="word-window">
+        <div id="word-card">
+          <div id="word"></div>
+          <div id="translation"></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="test-screen" class="screen">
+      <h2>Quiz</h2>
+      <p id="progress"></p>
+      <p id="question"></p>
+
+      <div id="answers"></div>
+
+      <p id="result"></p>
+      <div id="mistakes"></div>
+
+      <button id="restart-btn">Restart</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
